@@ -47,4 +47,4 @@ end
 gem "mongoid", "~> 9.1"
 
 # Renders the docs and the blog post from Markdown
-gem "commonmarker", "~> 2.10"
+gem "commonmarker", "~> 3.0"
