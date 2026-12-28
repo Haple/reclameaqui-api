@@ -35,7 +35,7 @@ group :development, :test do
 end
 
 group :test do
-  gem "webmock", "~> 3.34"
+  gem "webmock", "~> 6.0"
 end
 
 group :development do
